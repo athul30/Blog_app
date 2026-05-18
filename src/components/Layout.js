@@ -27,7 +27,6 @@ export default function Layout() {
       <footer className={styles.footer}>
         <div className={styles.footerInner}>
           <span>© 2024 The Blog</span>
-          <span>Built with React Router v6</span>
         </div>
       </footer>
     </div>
